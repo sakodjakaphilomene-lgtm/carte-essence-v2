@@ -10,7 +10,7 @@ export default function Page() {
         <div>
           <h1 className="text-lg font-bold leading-tight">Carte des stations-service</h1>
           <p className="text-xs text-slate-500">
-            Trouvez le carburant le moins cher près de chez vous, en Île-de-France
+            Trouvez le carburant le moins cher près de chez vous, partout en France
           </p>
         </div>
       </header>
