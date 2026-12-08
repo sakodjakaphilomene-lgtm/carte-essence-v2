@@ -2,8 +2,18 @@ import CarteChargee from '@/components/CarteChargee';
 
 export default function Page() {
   return (
-    <main>
-      <h1>Carte des stations-service</h1>
+    <main className="flex min-h-dvh flex-col bg-white md:h-dvh">
+      <header className="flex items-center gap-3 border-b border-slate-200 bg-white px-4 py-3 text-slate-900">
+        <span className="text-2xl" aria-hidden>
+          ⛽
+        </span>
+        <div>
+          <h1 className="text-lg font-bold leading-tight">Carte des stations-service</h1>
+          <p className="text-xs text-slate-500">
+            Trouvez le carburant le moins cher près de chez vous, en Île-de-France
+          </p>
+        </div>
+      </header>
       <CarteChargee />
     </main>
   );
