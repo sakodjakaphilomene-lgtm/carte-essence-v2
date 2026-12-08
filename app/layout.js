@@ -14,6 +14,7 @@ const geistMono = Geist_Mono({
 export const metadata = {
   title: "Carte des stations-service",
   description: "Prix des carburants en temps réel partout en France",
+  authors: [{ name: "DJAKA" }],
 };
 
 export default function RootLayout({ children }) {

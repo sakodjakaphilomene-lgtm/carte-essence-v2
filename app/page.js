@@ -15,6 +15,10 @@ export default function Page() {
         </div>
       </header>
       <CarteChargee />
+      <footer className="border-t border-slate-200 bg-white px-4 py-2 text-center text-xs text-slate-500">
+        Réalisé par <strong>DJAKA</strong> · Données : ministère de l&apos;Économie (prix), IGN
+        (adresses), OpenStreetMap (fond de carte)
+      </footer>
     </main>
   );
 }
