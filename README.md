@@ -4,6 +4,8 @@
 
 Projet réalisé par **DJAKA**, étudiante en BTS SIO option SLAM.
 
+**🌐 Démo en ligne : [carte-essence-v2.vercel.app](https://carte-essence-v2.vercel.app)**
+
 > Version 2 du projet [carte-essence](https://github.com/sakodjakaphilomene-lgtm/carte-essence), qui reste disponible tel qu'il a été rendu. La v1 affichait les stations d'Île-de-France à partir d'un fichier figé ; la v2 couvre toute la France en interrogeant l'API officielle, et ajoute la recherche, la géolocalisation et l'aide au choix.
 
 ## Fonctionnalités
